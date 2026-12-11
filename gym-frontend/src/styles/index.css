@@ -1,0 +1,52 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-black: #0a0a0a;
+  --color-white: #ffffff;
+  --color-charcoal: #202020;
+  --color-grey: #858585;
+  --color-off-white: #f5f5f2;
+  --color-border-subtle: #e5e5e5;
+  --color-surface-high: #eaeae6;
+  --color-text-muted: #5d5f5d;
+
+  --font-display: 'Playfair', Georgia, serif;
+  --font-body: 'DM Sans', sans-serif;
+  --font-mono: 'DM Mono', monospace;
+
+  --space-gutter-xs: 4px;
+  --space-gutter-sm: 8px;
+  --space-gutter-md: 16px;
+  --space-gutter-lg: 24px;
+  --space-gutter-xl: 32px;
+  --space-section: 64px;
+  --space-section-lg: 96px;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    color: var(--color-black);
+    background-color: var(--color-white);
+  }
+
+  body {
+    font-family: var(--font-body);
+    margin: 0;
+    min-height: 100vh;
+  }
+}
+
+.material-symbols-outlined {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  line-height: 1 !important;
+  box-sizing: content-box;
+  overflow: hidden;
+  white-space: nowrap;
+  direction: ltr;
+  vertical-align: middle;
+}
